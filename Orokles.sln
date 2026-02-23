@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Orokles", "Orokles\Orokles.csproj", "{8B42ECBB-B728-4435-87C5-B40C8EC4CFA5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8B42ECBB-B728-4435-87C5-B40C8EC4CFA5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8B42ECBB-B728-4435-87C5-B40C8EC4CFA5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8B42ECBB-B728-4435-87C5-B40C8EC4CFA5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8B42ECBB-B728-4435-87C5-B40C8EC4CFA5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1D16C64A-6BFA-4F37-9D4B-34A2CBBF6626}
+	EndGlobalSection
+EndGlobal
